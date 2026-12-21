@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexi_bg">#0F1117</color>
+    <color name="nexi_surface">#1A1D28</color>
+    <color name="nexi_surface_alt">#232735</color>
+    <color name="nexi_primary">#6C8CFF</color>
+    <color name="nexi_primary_dark">#4A6BE0</color>
+    <color name="nexi_accent">#4ED6A8</color>
+    <color name="nexi_text">#F2F4F8</color>
+    <color name="nexi_text_muted">#9AA2B5</color>
+    <color name="nexi_danger">#FF6B6B</color>
+    <color name="nexi_warning">#FFB84D</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "317597338791",
+    "project_id": "nexi-7d0d7",
+    "storage_bucket": "nexi-7d0d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317597338791:android:ab1c342888d8a6c69fdf82",
+        "android_client_info": {
+          "package_name": "com.nexi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_R5KCUZ_dbjaPn15Vn3Lql3CP6gPEGcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

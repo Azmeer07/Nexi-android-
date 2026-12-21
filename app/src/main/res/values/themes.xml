@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Nexi" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nexi_primary</item>
+        <item name="colorPrimaryVariant">@color/nexi_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/nexi_accent</item>
+        <item name="colorOnSecondary">#06281F</item>
+        <item name="android:colorBackground">@color/nexi_bg</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/nexi_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:textColorPrimary">@color/nexi_text</item>
+        <item name="android:textColorSecondary">@color/nexi_text_muted</item>
+    </style>
+</resources>
